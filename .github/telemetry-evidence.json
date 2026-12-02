@@ -1,0 +1,25 @@
+{
+  "owner": "bhatadarsh",
+  "ci_baseline": {
+    "audited_on": "2026-12-02",
+    "passed": 1984,
+    "suites": [
+      {"system": "AegisHire Enterprise", "suite": "Backend pytest", "passed": 696},
+      {"system": "AegisHire Enterprise", "suite": "Frontend Vitest", "passed": 307},
+      {"system": "NexAssess", "suite": "Default Jest", "passed": 888},
+      {"system": "NexusRank", "suite": "Backend pytest", "passed": 93}
+    ]
+  },
+  "featured_stacks": {
+    "AegisHire Enterprise": "FastAPI",
+    "NexAssess": "Next.js",
+    "NexusRank": "FastAPI",
+    "AWS EKS + SRE Observability": "AWS IaC"
+  },
+  "build_focus": ["Application lifecycle", "Evidence & session integrity"],
+  "activity_snapshot": {
+    "through": "2026-12-01",
+    "contributions": 879,
+    "streak_days": 5
+  }
+}

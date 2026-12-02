@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="225" viewBox="0 0 896 225" role="img" aria-labelledby="title description">
+  <title id="title">Adarsh Bhavimane</title>
+  <desc id="description">Associate Software Engineer · Backend, Cloud &amp; Applied AI. Schematic showing external evidence informing authoritative state and review.</desc>
+  <defs>
+    <pattern id="blueprint" x="1" y="1" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".85" fill="#3F3F46"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes signal { 0%, 100% { opacity: .38; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: no-preference) { .signal { animation: signal 3.4s ease-in-out infinite; } }
+    .identity-compact { display: none; }
+    @media (max-width: 520px) {
+      .identity-wide { display: none; }
+      .identity-compact { display: inline; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="895" height="224" rx="14" fill="#09090B" stroke="#27272A"/>
+  <rect x="1" y="1" width="894" height="223" rx="14" fill="url(#blueprint)" opacity=".47"/>
+  <rect x="25" y="34" width="467" height="153" rx="12" fill="#09090B" opacity=".95"/>
+  <path d="M32 53h18m-18 0v10M32 169v11h18" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="32" y="119" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="53" font-weight="700" letter-spacing="-1.9">Adarsh Bhavimane</text>
+  <g fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-weight="500">
+    <text class="identity-wide" x="34" y="152" font-size="16.5" letter-spacing="-.15">Associate Software Engineer · Backend, Cloud &amp; Applied AI</text>
+    <g class="identity-compact" font-size="26">
+      <text x="34" y="147">Associate Software Engineer</text>
+      <text x="34" y="173">Backend, Cloud &amp; Applied AI</text>
+    </g>
+  </g>
+  <rect x="510.5" y="21.5" width="360" height="181" rx="10" fill="#111114" stroke="#27272A"/>
+  <rect x="511" y="22" width="359" height="180" rx="10" fill="url(#blueprint)" opacity=".52"/>
+  <path d="M530 41h10m-10 0v10m320-10h-10m10 0v10M530 184h10m-10 0v-10m320 10h-10m10 0v-10" fill="none" stroke="#3F3F46"/>
+  <path d="M669 85h48" fill="none" stroke="#A1A1AA" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path d="M781 105v29" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="543.5" y="65.5" width="125" height="39" rx="7" fill="#18181B" stroke="#3F3F46" stroke-dasharray="4 4"/>
+  <rect x="717.5" y="65.5" width="127" height="39" rx="7" fill="#10222B" stroke="#38BDF8"/>
+  <rect x="717.5" y="134.5" width="127" height="39" rx="7" fill="#10222B" stroke="#38BDF8"/>
+  <circle cx="694" cy="85" r="4" fill="#38BDF8" class="signal"/>
+  <circle cx="781" cy="119" r="3" fill="#38BDF8"/>
+  <g fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1" text-anchor="middle">
+    <text x="606" y="90">EVIDENCE</text>
+    <text x="781" y="90">STATE</text>
+    <text x="781" y="159">REVIEW</text>
+  </g>
+</svg>

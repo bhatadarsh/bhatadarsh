@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="176" viewBox="0 0 896 176" role="img" aria-labelledby="title description">
+  <title id="title">Engineering telemetry</title>
+  <desc id="description">1,984 passing CI checks as of 2026-12-02. GitHub activity over 365 complete days. 879 contributions. 5-day streak · 2026-12-01. The featured stacks are 2× FastAPI · 1× Next.js · 1× AWS IaC. The build focus is Application lifecycle and Evidence &amp; session integrity.</desc>
+  <metadata id="activity-snapshot">{"contributions": 879, "streak_days": 5, "through": "2026-12-01"}</metadata>
+  <rect x=".5" y=".5" width="895" height="175" rx="14" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="310.5" y="13.5" width="572" height="149" rx="9" fill="#F8FAFC" stroke="#E4E4E7"/>
+  <path d="M328 92H606M621 29v117" stroke="#E4E4E7"/>
+  <g fill="#075985" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600" letter-spacing=".7">
+    <circle cx="31" cy="37" r="4" fill="#10B981"/>
+    <text x="44" y="41">PASSING CI CHECKS</text>
+    <text x="329" y="39">GITHUB ACTIVITY · 365 DAYS</text>
+    <text x="329" y="117">FEATURED STACKS</text>
+    <text x="644" y="39">BUILD FOCUS</text>
+  </g>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="25" y="110" fill="#09090B" font-size="67" font-weight="700" letter-spacing="-2.8">1,984</text>
+    <text x="29" y="151" fill="#52525B" font-size="14">CI baseline · 2026-12-02</text>
+    <text x="328" y="64" fill="#09090B" font-size="21" font-weight="600">879 contributions</text>
+    <text x="329" y="83" fill="#52525B" font-size="14">5-day streak · 2026-12-01</text>
+    <text x="329" y="141" fill="#09090B" font-size="16">2× FastAPI · 1× Next.js · 1× AWS IaC</text>
+    <text x="644" y="69" fill="#09090B" font-size="22" font-weight="600">Application lifecycle</text>
+    <text x="644" y="92" fill="#52525B" font-size="17">Evidence &amp; session integrity</text>
+  </g>
+  <path d="M651 125h25" stroke="#52525B" stroke-dasharray="3 4"/>
+  <path d="M685 125h25" stroke="#0284C7"/>
+  <circle cx="648" cy="125" r="3" fill="none" stroke="#52525B"/>
+  <circle cx="681" cy="125" r="4" fill="none" stroke="#0284C7"/>
+  <circle cx="714" cy="125" r="3" fill="#0284C7"/>
+  <g fill="#0284C7">
+    <rect x="28.00" y="124" width="82.44" height="3" rx="1.5" opacity="1"/>
+    <rect x="114.44" y="124" width="36.36" height="3" rx="1.5" opacity="0.64"/>
+    <rect x="154.80" y="124" width="105.18" height="3" rx="1.5" opacity="1"/>
+    <rect x="263.98" y="124" width="11.02" height="3" rx="1.5" opacity="0.64"/>
+  </g>
+</svg>
