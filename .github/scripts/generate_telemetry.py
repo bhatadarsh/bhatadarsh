@@ -1,7 +1,6 @@
 """Render the profile telemetry from audited CI evidence and GitHub activity."""
 
 import argparse
-from collections import Counter
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
 import json
@@ -29,16 +28,8 @@ query ProfileActivity($owner: String!, $from: DateTime!, $to: DateTime!) {
 }
 """
 PALETTES = {
-    "dark": {
-        "canvas": "#09090B", "panel": "#111114", "edge": "#27272A",
-        "ink": "#FAFAFA", "muted": "#A1A1AA", "accent": "#38BDF8",
-        "accent_ink": "#7DD3FC", "verified": "#10B981",
-    },
-    "light": {
-        "canvas": "#FFFFFF", "panel": "#F8FAFC", "edge": "#E4E4E7",
-        "ink": "#09090B", "muted": "#52525B", "accent": "#0284C7",
-        "accent_ink": "#075985", "verified": "#10B981",
-    },
+    "dark": {"paper": "#171b2a", "ink": "#faf3e7", "accent": "#ffd16e"},
+    "light": {"paper": "#f8f3e8", "ink": "#161b2a", "accent": "#ffd16e"},
 }
 
 
@@ -157,64 +148,42 @@ def render_telemetry(evidence, activity, palette):
     if passed <= 0 or any(count <= 0 for count in suite_counts) or sum(suite_counts) != passed:
         raise ValueError("CI baseline does not match the audited suite counts")
 
-    stacks = Counter(evidence["featured_stacks"].values())
-    stack_line = " · ".join(f"{count}× {name}" for name, count in stacks.items())
-    focus, focus_detail = evidence["build_focus"]
-    summary = f"{activity.contributions:,} contributions" if activity else "Activity unavailable"
-    streak = f"{activity.streak_days}-day streak · {activity.through}" if activity else "See GitHub profile"
     metadata = json.dumps(activity.record() if activity else None, sort_keys=True)
-    description = (
-        f"{passed:,} passing CI checks as of {ci['audited_on']}. "
-        f"GitHub activity over 365 complete days. {summary}. {streak}. "
-        f"The featured stacks are {stack_line}. The build focus is {focus} and {focus_detail}."
-    )
-
-    x = 28.0
-    available_width = 247 - 4 * (len(suite_counts) - 1)
+    contributions = f"{activity.contributions:,}" if activity else "Unavailable"
+    window = f"365 days to {activity.through}" if activity else "No dated snapshot"
+    streak = f"{activity.streak_days}-day streak at window end" if activity else ""
+    # One segment per audited suite, in evidence order.
+    left = 22
     bars = []
     for index, count in enumerate(suite_counts):
-        width = count * available_width / passed
-        opacity = 1 if index % 2 == 0 else 0.64
+        width = 248 * count / passed
         bars.append(
-            f'    <rect x="{x:.2f}" y="124" width="{width:.2f}" height="3" rx="1.5" opacity="{opacity}"/>'
+            f'<rect x="{left:.2f}" y="98" width="{width:.2f}" height="7" '
+            f'opacity="{1 if index % 2 == 0 else 0.55}"/>'
         )
-        x += width + 4
-    bars_markup = "\n".join(bars)
-    p = palette
-    return f"""<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="{SVG_NS}" width="896" height="176" viewBox="0 0 896 176" role="img" aria-labelledby="title description">
-  <title id="title">Engineering telemetry</title>
-  <desc id="description">{escape(description)}</desc>
+        left += width + 3
+    segments = "\n".join(bars)
+    return f"""<svg xmlns="{SVG_NS}" width="600" height="148" viewBox="0 0 600 148" role="img" aria-labelledby="title desc">
+  <title id="title">Test bench</title>
+  <desc id="desc">{passed:,} passing CI checks. GitHub contributions: {contributions}. {window}. {streak}.</desc>
   <metadata id="activity-snapshot">{escape(metadata)}</metadata>
-  <rect x=".5" y=".5" width="895" height="175" rx="14" fill="{p['canvas']}" stroke="{p['edge']}"/>
-  <rect x="310.5" y="13.5" width="572" height="149" rx="9" fill="{p['panel']}" stroke="{p['edge']}"/>
-  <path d="M328 92H606M621 29v117" stroke="{p['edge']}"/>
-  <g fill="{p['accent_ink']}" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600" letter-spacing=".7">
-    <circle cx="31" cy="37" r="4" fill="{p['verified']}"/>
-    <text x="44" y="41">PASSING CI CHECKS</text>
-    <text x="329" y="39">GITHUB ACTIVITY · 365 DAYS</text>
-    <text x="329" y="117">FEATURED STACKS</text>
-    <text x="644" y="39">BUILD FOCUS</text>
+  <rect width="600" height="148" rx="12" fill="{palette['paper']}"/>
+  <rect width="305" height="148" rx="12" fill="{palette['accent']}"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#261e29">
+    <text x="22" y="31" font-size="15" letter-spacing="1">PASSING CI CHECKS</text>
+    <text x="19" y="85" font-family="Georgia, serif" font-size="57">{passed:,}</text>
+    {segments}
+    <text x="22" y="130" font-size="16">Baseline · {ci['audited_on']}</text>
   </g>
-  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
-    <text x="25" y="110" fill="{p['ink']}" font-size="67" font-weight="700" letter-spacing="-2.8">{passed:,}</text>
-    <text x="29" y="151" fill="{p['muted']}" font-size="14">CI baseline · {ci['audited_on']}</text>
-    <text x="328" y="64" fill="{p['ink']}" font-size="21" font-weight="600">{escape(summary)}</text>
-    <text x="329" y="83" fill="{p['muted']}" font-size="14">{escape(streak)}</text>
-    <text x="329" y="141" fill="{p['ink']}" font-size="16">{escape(stack_line)}</text>
-    <text x="644" y="69" fill="{p['ink']}" font-size="22" font-weight="600">{escape(focus)}</text>
-    <text x="644" y="92" fill="{p['muted']}" font-size="17">{escape(focus_detail)}</text>
-  </g>
-  <path d="M651 125h25" stroke="{p['muted']}" stroke-dasharray="3 4"/>
-  <path d="M685 125h25" stroke="{p['accent']}"/>
-  <circle cx="648" cy="125" r="3" fill="none" stroke="{p['muted']}"/>
-  <circle cx="681" cy="125" r="4" fill="none" stroke="{p['accent']}"/>
-  <circle cx="714" cy="125" r="3" fill="{p['accent']}"/>
-  <g fill="{p['accent']}">
-{bars_markup}
+  <g font-family="Segoe UI, Arial, sans-serif" fill="{palette['ink']}">
+    <text x="326" y="31" font-size="15" letter-spacing="1">GITHUB CONTRIBUTIONS</text>
+    <text x="324" y="83" font-family="Georgia, serif" font-size="44">{contributions}</text>
+    <text x="326" y="108" font-size="16">{window}</text>
+    <text x="326" y="130" font-size="16">{streak}</text>
   </g>
 </svg>
 """
+
 
 
 def main():

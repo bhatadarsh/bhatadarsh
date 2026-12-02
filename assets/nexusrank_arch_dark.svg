@@ -1,39 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="896" height="302" viewBox="0 0 896 302" role="img" aria-labelledby="title description">
-  <title id="title">Ranking provenance</title>
-  <desc id="description">Validated scans store provider observations with source and coverage. Only comparable observations can inform historical movement. Exports include result provenance.</desc>
-  <defs>
-    <marker id="state-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="m1 1 5 3-5 3" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
-    </marker>
-    <marker id="observation-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="m1 1 5 3-5 3" fill="none" stroke="#A1A1AA" stroke-width="1.4"/>
-    </marker>
-  </defs>
-  <rect x=".5" y=".5" width="895" height="301" rx="14" fill="#09090B" stroke="#27272A"/>
-  <text x="30" y="40" fill="#7DD3FC" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.05">RANKING PROVENANCE</text>
-  <path d="M30 56H866M30 252H866" stroke="#27272A"/>
-  <path d="M267 109H323" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#state-arrow)"/>
-  <path d="M567 109H623" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#state-arrow)"/>
-  <path d="M448 178V146" fill="none" stroke="#A1A1AA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#observation-arrow)"/>
-  <path d="M567 124H595V209H623" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#state-arrow)"/>
-  <rect x="30.5" y="78.5" width="235" height="61" rx="8" fill="#10222B" stroke="#38BDF8"/>
-  <text x="45" y="104" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="600">Rank scan</text>
-  <text x="45" y="124" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Validated CSV / XLSX input</text>
-  <rect x="330.5" y="78.5" width="235" height="61" rx="8" fill="#10222B" stroke="#38BDF8"/>
-  <text x="345" y="104" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="600">Observation record</text>
-  <text x="345" y="124" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Source + coverage + settings</text>
-  <rect x="630.5" y="78.5" width="235" height="61" rx="8" fill="#10222B" stroke="#38BDF8"/>
-  <text x="645" y="104" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="600">Comparable history</text>
-  <text x="645" y="124" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Like-for-like rank movement</text>
-  <rect x="330.5" y="178.5" width="235" height="61" rx="8" fill="#18181B" stroke="#3F3F46" stroke-dasharray="4 4"/>
-  <text x="345" y="204" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="600">Provider response</text>
-  <text x="345" y="224" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Live or explicit simulation</text>
-  <rect x="630.5" y="178.5" width="235" height="61" rx="8" fill="#10222B" stroke="#38BDF8"/>
-  <text x="645" y="204" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="600">CSV / XLSX export</text>
-  <text x="645" y="224" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Results include provenance</text>
-  <path d="M30 274h28" stroke="#38BDF8" stroke-width="2"/>
-  <text x="67" y="279" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">Authoritative state</text>
-  <path d="M222 274h28" stroke="#A1A1AA" stroke-width="2" stroke-dasharray="5 5"/>
-  <text x="259" y="279" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">External observation</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="258" viewBox="0 0 400 258" role="img" aria-label="NexusRank">
+<title>NexusRank</title>
+<rect width="400" height="258" rx="14" fill="#171b2a"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#faf3e7">
+<defs><linearGradient id="wash" x2="1" y2="1"><stop stop-color="#195559"/><stop offset="1" stop-color="#191c35"/></linearGradient><clipPath id="print"><rect x="7" y="7" width="386" height="122" rx="9"/></clipPath></defs>
+<g clip-path="url(#print)"><rect width="400" height="130" fill="url(#wash)"/><circle cx="306" cy="35" r="44" fill="#79d9d5" opacity=".26"/>
+<g fill="none" stroke="#79d9d5" stroke-width="1.6"><path d="M70 120 C140 120 152 12 204 55 S272 106 333 18"/>
+<path d="M70 117 C140 114 152 15 204 57 S272 102 333 21"/>
+<path d="M70 114 C140 108 152 18 204 59 S272 98 333 24"/>
+<path d="M70 111 C140 102 152 21 204 61 S272 94 333 27"/>
+<path d="M70 108 C140 96 152 24 204 63 S272 90 333 30"/>
+<path d="M70 105 C140 90 152 27 204 65 S272 86 333 33"/>
+<path d="M70 102 C140 84 152 30 204 67 S272 82 333 36"/>
+<path d="M70 99 C140 78 152 33 204 69 S272 78 333 39"/>
+<path d="M70 96 C140 72 152 36 204 71 S272 74 333 42"/>
+<path d="M70 93 C140 66 152 39 204 73 S272 70 333 45"/>
+<path d="M70 90 C140 60 152 42 204 75 S272 66 333 48"/>
+<path d="M70 87 C140 54 152 45 204 77 S272 62 333 51"/>
+<path d="M70 84 C140 48 152 48 204 79 S272 58 333 54"/>
+<path d="M70 81 C140 42 152 51 204 81 S272 54 333 57"/>
+<path d="M70 78 C140 36 152 54 204 83 S272 50 333 60"/>
+<path d="M70 75 C140 30 152 57 204 85 S272 46 333 63"/></g></g>
+<text x="18" y="151" font-size="12" letter-spacing="1.6">LOCAL-FIRST RANK TRACKER</text>
+<text x="16" y="184" font-size="32" font-family="Georgia, serif">NexusRank</text>
+<text x="18" y="207" font-size="15" >Did the rank move, or did the source change?</text>
+<text x="18" y="227" font-size="15" >Compare scans only when their coverage matches.</text>
+<text x="18" y="249" font-size="13" fill="#c1bfd0">FastAPI  /  SQLite</text>
+</g>
 </svg>

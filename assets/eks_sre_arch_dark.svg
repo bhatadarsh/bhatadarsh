@@ -1,38 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="896" height="327" viewBox="0 0 896 327" role="img" aria-labelledby="title description">
-  <title id="title">Traffic and observability</title>
-  <desc id="description">Two independent labs. An ALB routes traffic to the EKS workload. Separately, Prometheus scrapes Node Exporter for host metrics.</desc>
-  <defs>
-    <marker id="state-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="m1 1 5 3-5 3" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
-    </marker>
-    <marker id="observation-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="m1 1 5 3-5 3" fill="none" stroke="#A1A1AA" stroke-width="1.4"/>
-    </marker>
-  </defs>
-  <rect x=".5" y=".5" width="895" height="326" rx="14" fill="#09090B" stroke="#27272A"/>
-  <text x="30" y="40" fill="#7DD3FC" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.05">TRAFFIC AND OBSERVABILITY</text>
-  <path d="M30 56H866M30 277H866" stroke="#27272A"/>
-  <rect x="30.5" y="72.5" width="410" height="193" rx="9" fill="#111114" stroke="#27272A"/>
-  <rect x="455.5" y="72.5" width="410" height="193" rx="9" fill="#111114" stroke="#27272A"/>
-  <text x="49" y="96" fill="#7DD3FC" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600" letter-spacing=".8">AWS WORKLOAD LAB</text>
-  <text x="474" y="96" fill="#7DD3FC" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600" letter-spacing=".8">HOST OBSERVABILITY LAB</text>
-  <path d="M235 170V189" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#state-arrow)"/>
-  <path d="M660 170V189" fill="none" stroke="#A1A1AA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#observation-arrow)"/>
-  <rect x="49.5" y="108.5" width="372" height="61" rx="8" fill="#10222B" stroke="#38BDF8"/>
-  <text x="64" y="134" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="600">ALB ingress</text>
-  <text x="64" y="154" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">AWS Load Balancer Controller</text>
-  <rect x="49.5" y="190.5" width="372" height="61" rx="8" fill="#10222B" stroke="#38BDF8"/>
-  <text x="64" y="216" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="600">EKS workload</text>
-  <text x="64" y="236" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">React + Node.js + MongoDB</text>
-  <rect x="474.5" y="108.5" width="372" height="61" rx="8" fill="#18181B" stroke="#3F3F46" stroke-dasharray="4 4"/>
-  <text x="489" y="134" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="600">Node Exporter</text>
-  <text x="489" y="154" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Host metrics</text>
-  <rect x="474.5" y="190.5" width="372" height="61" rx="8" fill="#111114" stroke="#27272A"/>
-  <text x="489" y="216" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="600">Prometheus</text>
-  <text x="489" y="236" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Jenkins starts the monitoring stack</text>
-  <path d="M30 299h28" stroke="#38BDF8" stroke-width="2"/>
-  <text x="67" y="304" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">Authoritative state</text>
-  <path d="M222 299h28" stroke="#A1A1AA" stroke-width="2" stroke-dasharray="5 5"/>
-  <text x="259" y="304" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">External observation</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="258" viewBox="0 0 400 258" role="img" aria-label="AWS EKS + SRE">
+<title>AWS EKS + SRE</title>
+<rect width="400" height="258" rx="14" fill="#171b2a"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#faf3e7">
+<defs><linearGradient id="wash" x2="1" y2="1"><stop stop-color="#71521a"/><stop offset="1" stop-color="#191c35"/></linearGradient><clipPath id="print"><rect x="7" y="7" width="386" height="122" rx="9"/></clipPath></defs>
+<g clip-path="url(#print)"><rect width="400" height="130" fill="url(#wash)"/><circle cx="306" cy="35" r="44" fill="#ffd16e" opacity=".26"/>
+<g fill="none" stroke="#ffd16e" stroke-width="1.6"><path d="M115 66 l81 -42 81 42 -81 42Z"/>
+<path d="M117 69 l81 -42 81 42 -81 42Z"/>
+<path d="M119 72 l81 -42 81 42 -81 42Z"/>
+<path d="M121 75 l81 -42 81 42 -81 42Z"/>
+<path d="M123 78 l81 -42 81 42 -81 42Z"/>
+<path d="M125 81 l81 -42 81 42 -81 42Z"/>
+<path d="M127 84 l81 -42 81 42 -81 42Z"/>
+<path d="M129 87 l81 -42 81 42 -81 42Z"/>
+<path d="M131 90 l81 -42 81 42 -81 42Z"/>
+<path d="M133 93 l81 -42 81 42 -81 42Z"/>
+<path d="M135 96 l81 -42 81 42 -81 42Z"/>
+<path d="M137 99 l81 -42 81 42 -81 42Z"/>
+<path d="M139 102 l81 -42 81 42 -81 42Z"/>
+<path d="M141 105 l81 -42 81 42 -81 42Z"/>
+<path d="M143 108 l81 -42 81 42 -81 42Z"/>
+<path d="M145 111 l81 -42 81 42 -81 42Z"/></g></g>
+<text x="18" y="151" font-size="12" letter-spacing="1.6">INFRASTRUCTURE &amp; OBSERVABILITY LAB</text>
+<text x="16" y="184" font-size="32" font-family="Georgia, serif">AWS EKS + SRE</text>
+<text x="18" y="207" font-size="15" >One lab runs a three-tier app on EKS.</text>
+<text x="18" y="227" font-size="15" >Another turns host metrics into Grafana panels.</text>
+<text x="18" y="249" font-size="13" fill="#c1bfd0">Terraform  /  Prometheus</text>
+</g>
 </svg>

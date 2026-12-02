@@ -1,46 +1,39 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="896" height="225" viewBox="0 0 896 225" role="img" aria-labelledby="title description">
-  <title id="title">Adarsh Bhavimane</title>
-  <desc id="description">Associate Software Engineer · Backend, Cloud &amp; Applied AI. Schematic showing external evidence informing authoritative state and review.</desc>
-  <defs>
-    <pattern id="blueprint" x="1" y="1" width="15" height="15" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r=".85" fill="#3F3F46"/>
-    </pattern>
-  </defs>
-  <style>
-    @keyframes signal { 0%, 100% { opacity: .38; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: no-preference) { .signal { animation: signal 3.4s ease-in-out infinite; } }
-    .identity-compact { display: none; }
-    @media (max-width: 520px) {
-      .identity-wide { display: none; }
-      .identity-compact { display: inline; }
-    }
-  </style>
-  <rect x=".5" y=".5" width="895" height="224" rx="14" fill="#09090B" stroke="#27272A"/>
-  <rect x="1" y="1" width="894" height="223" rx="14" fill="url(#blueprint)" opacity=".47"/>
-  <rect x="25" y="34" width="467" height="153" rx="12" fill="#09090B" opacity=".95"/>
-  <path d="M32 53h18m-18 0v10M32 169v11h18" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
-  <text x="32" y="119" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="53" font-weight="700" letter-spacing="-1.9">Adarsh Bhavimane</text>
-  <g fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-weight="500">
-    <text class="identity-wide" x="34" y="152" font-size="16.5" letter-spacing="-.15">Associate Software Engineer · Backend, Cloud &amp; Applied AI</text>
-    <g class="identity-compact" font-size="26">
-      <text x="34" y="147">Associate Software Engineer</text>
-      <text x="34" y="173">Backend, Cloud &amp; Applied AI</text>
-    </g>
-  </g>
-  <rect x="510.5" y="21.5" width="360" height="181" rx="10" fill="#111114" stroke="#27272A"/>
-  <rect x="511" y="22" width="359" height="180" rx="10" fill="url(#blueprint)" opacity=".52"/>
-  <path d="M530 41h10m-10 0v10m320-10h-10m10 0v10M530 184h10m-10 0v-10m320 10h-10m10 0v-10" fill="none" stroke="#3F3F46"/>
-  <path d="M669 85h48" fill="none" stroke="#A1A1AA" stroke-width="1.5" stroke-dasharray="4 5"/>
-  <path d="M781 105v29" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
-  <rect x="543.5" y="65.5" width="125" height="39" rx="7" fill="#18181B" stroke="#3F3F46" stroke-dasharray="4 4"/>
-  <rect x="717.5" y="65.5" width="127" height="39" rx="7" fill="#10222B" stroke="#38BDF8"/>
-  <rect x="717.5" y="134.5" width="127" height="39" rx="7" fill="#10222B" stroke="#38BDF8"/>
-  <circle cx="694" cy="85" r="4" fill="#38BDF8" class="signal"/>
-  <circle cx="781" cy="119" r="3" fill="#38BDF8"/>
-  <g fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1" text-anchor="middle">
-    <text x="606" y="90">EVIDENCE</text>
-    <text x="781" y="90">STATE</text>
-    <text x="781" y="159">REVIEW</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 820 260" role="img" aria-label="Adarsh Bhavimane · Associate Software Engineer">
+<title>Adarsh Bhavimane · Associate Software Engineer</title>
+<rect width="820" height="260" rx="14" fill="#171b2a"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#faf3e7">
+<defs><linearGradient id="ink"><stop stop-color="#ff805c"/><stop offset=".48" stop-color="#ffe1ab"/><stop offset="1" stop-color="#ae90ff"/></linearGradient></defs>
+<g fill="none" stroke="url(#ink)" stroke-width="2.7"><ellipse cx="646" cy="130" rx="60" ry="112" transform="rotate(-25 646 130)" />
+<ellipse cx="648.4" cy="128.9" rx="61.5" ry="110.4" transform="rotate(-23 648.4 128.9)" />
+<ellipse cx="650.8" cy="127.8" rx="63" ry="108.8" transform="rotate(-21 650.8 127.8)" />
+<ellipse cx="653.2" cy="126.7" rx="64.5" ry="107.2" transform="rotate(-19 653.2 126.7)" />
+<ellipse cx="655.6" cy="125.6" rx="66" ry="105.6" transform="rotate(-17 655.6 125.6)" />
+<ellipse cx="658" cy="124.5" rx="67.5" ry="104" transform="rotate(-15 658 124.5)" />
+<ellipse cx="660.4" cy="123.4" rx="69" ry="102.4" transform="rotate(-13 660.4 123.4)" />
+<ellipse cx="662.8" cy="122.3" rx="70.5" ry="100.8" transform="rotate(-11 662.8 122.3)" />
+<ellipse cx="665.2" cy="121.2" rx="72" ry="99.2" transform="rotate(-9 665.2 121.2)" />
+<ellipse cx="667.6" cy="120.1" rx="73.5" ry="97.6" transform="rotate(-7 667.6 120.1)" />
+<ellipse cx="670" cy="119" rx="75" ry="96" transform="rotate(-5 670 119)" />
+<ellipse cx="672.4" cy="117.9" rx="76.5" ry="94.4" transform="rotate(-3 672.4 117.9)" />
+<ellipse cx="674.8" cy="116.8" rx="78" ry="92.8" transform="rotate(-1 674.8 116.8)" />
+<ellipse cx="677.2" cy="115.7" rx="79.5" ry="91.2" transform="rotate(1 677.2 115.7)" />
+<ellipse cx="679.6" cy="114.6" rx="81" ry="89.6" transform="rotate(3 679.6 114.6)" />
+<ellipse cx="682" cy="113.5" rx="82.5" ry="88" transform="rotate(5 682 113.5)" />
+<ellipse cx="684.4" cy="112.4" rx="84" ry="86.4" transform="rotate(7 684.4 112.4)" />
+<ellipse cx="686.8" cy="111.3" rx="85.5" ry="84.8" transform="rotate(9 686.8 111.3)" />
+<ellipse cx="689.2" cy="110.2" rx="87" ry="83.2" transform="rotate(11 689.2 110.2)" />
+<ellipse cx="691.6" cy="109.1" rx="88.5" ry="81.6" transform="rotate(13 691.6 109.1)" />
+<ellipse cx="694" cy="108" rx="90" ry="80" transform="rotate(15 694 108)" />
+<ellipse cx="696.4" cy="106.9" rx="91.5" ry="78.4" transform="rotate(17 696.4 106.9)" />
+<ellipse cx="698.8" cy="105.8" rx="93" ry="76.8" transform="rotate(19 698.8 105.8)" />
+<ellipse cx="701.2" cy="104.7" rx="94.5" ry="75.19999999999999" transform="rotate(21 701.2 104.7)" />
+<ellipse cx="703.6" cy="103.6" rx="96" ry="73.6" transform="rotate(23 703.6 103.6)" />
+<ellipse cx="706" cy="102.5" rx="97.5" ry="72" transform="rotate(25 706 102.5)" />
+<ellipse cx="708.4" cy="101.4" rx="99" ry="70.4" transform="rotate(27 708.4 101.4)" />
+<ellipse cx="710.8" cy="100.3" rx="100.5" ry="68.8" transform="rotate(29 710.8 100.3)" /></g>
+<text x="34" y="40" font-size="17" letter-spacing="3">SOFTWARE   /   FIELD GUIDE</text>
+<text x="30" y="122" font-size="78" font-family="Georgia, serif">Adarsh</text>
+<text x="30" y="195" font-size="78" font-family="Georgia, serif">Bhavimane</text>
+<text x="35" y="235" font-size="21" >Associate Software Engineer</text>
+</g>
 </svg>

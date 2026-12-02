@@ -28,6 +28,12 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 .github/scripts/generate_telemetry.py
 
+      - name: Check deterministic offline rendering
+        run: |
+          sha256sum assets/telemetry_{dark,light}.svg > "$RUNNER_TEMP/profile.sha256"
+          python3 .github/scripts/generate_telemetry.py --offline
+          sha256sum --check "$RUNNER_TEMP/profile.sha256"
+
       - name: Publish changed telemetry files
         env:
           PROFILE_BRANCH: ${{ github.event.repository.default_branch }}
