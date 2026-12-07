@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="148" viewBox="0 0 600 148" role="img" aria-labelledby="title desc">
   <title id="title">Test bench</title>
-  <desc id="desc">1,984 passing CI checks. GitHub contributions: 879. 365 days to 2026-12-01. 5-day streak at window end.</desc>
-  <metadata id="activity-snapshot">{"contributions": 879, "streak_days": 5, "through": "2026-12-01"}</metadata>
+  <desc id="desc">1,984 passing CI checks. GitHub contributions: 891. 365 days to 2026-12-06. 0-day streak at window end.</desc>
+  <metadata id="activity-snapshot">{"contributions": 891, "streak_days": 0, "through": "2026-12-06"}</metadata>
   <rect width="600" height="148" rx="12" fill="#f8f3e8"/>
   <rect width="305" height="148" rx="12" fill="#ffd16e"/>
   <g font-family="Segoe UI, Arial, sans-serif" fill="#261e29">
@@ -15,8 +15,8 @@
   </g>
   <g font-family="Segoe UI, Arial, sans-serif" fill="#161b2a">
     <text x="326" y="31" font-size="15" letter-spacing="1">GITHUB CONTRIBUTIONS</text>
-    <text x="324" y="83" font-family="Georgia, serif" font-size="44">879</text>
-    <text x="326" y="108" font-size="16">365 days to 2026-12-01</text>
-    <text x="326" y="130" font-size="16">5-day streak at window end</text>
+    <text x="324" y="83" font-family="Georgia, serif" font-size="44">891</text>
+    <text x="326" y="108" font-size="16">365 days to 2026-12-06</text>
+    <text x="326" y="130" font-size="16">0-day streak at window end</text>
   </g>
 </svg>
